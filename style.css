@@ -1,0 +1,109 @@
+h1 {
+  background-color: #FFFFFF;
+  color: #FDD6D6;
+  text-align: center;
+}
+
+a {
+  color: #FFFFFF;
+}
+
+body {
+  background-color: #DFF6FF;
+}
+
+/* mengubah div menjadi tampilan kartu */
+div.kartu-profil {
+  background: #FFD9E0;
+  width: 250px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px #FFFFFF;
+  text-align: center;
+}
+
+div.kartu-profil img{
+  border-radius: 50%;
+  border: 3px solid #C4EEFF;
+}
+
+.navigasi {
+  background-color: #FFD9E0;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.navigasi a {
+  text-decoration: none;
+}
+
+.navigasi .aktif {
+  font-weight: bold;
+  color: #E27878;
+}
+
+div.kartu-kontak{
+  background-color: #FFE4E9;
+  width: 80%;
+  /* elemen rata tengah horizontal */
+  margin: 0 auto;
+  padding: 10px;
+  /* sudut tumpul kotak */
+  border-radius: 10px;
+  text-align: center;
+
+}
+
+.tombol-medsos {
+  /* agar tombol melebar satu baris penuh */
+  display: block;
+  padding: 10px;
+  /* teks rata tengah */
+  text-align: center;
+  text-decoration: none;
+  margin: 8px;
+  /* sudut tumpul */
+  border-radius: 12px;
+}
+
+.wa {
+  background-color: #08FF3F;
+}
+
+.instagram {
+  background-color: #FF6F6F;
+}
+
+.galeri-container{
+  text-align: center;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* item galeri foto */
+.galeri-item{
+  width: 50%;
+  max-width: 180px;
+  display: inline-block;
+  margin: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+.galeri-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.galeri-item p {
+  padding: 0px;
+  line-break: 0.5;
+}
+
+#input-makanan {
+  width: 2em;
+}

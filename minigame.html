@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tabungan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="navigasi">
+    <a href="index.html">beranda</a> |
+    <a href="kontak.html">kontak</a> |
+    <a href="produk.html">produk</a> |
+    <a href="minigame.html" class="aktif">tabungan</a>
+  </nav>
+  
+  <h1>TABUNGAN</h1>
+  
+  <!-- area game -->
+  <div class="kartu-profil">
+    <img id="foto-uang" src="1 koin.jpg" alt="koin" width="100px">
+    
+    <h2 id="status-uang">💸mulai kaya</h2>
+    <p>Rp.: <b id="teks-kaya">0</b></p>
+    
+    <p>
+      <input type="number" id="input-kaya" value="1">
+      <button onclick="beriUang()">➕tabungan</button>
+    </p>
+    
+    <button onclick="ajakKaya()">➖tarik</button>
+    
+    <p>
+      <button onclick="reset()">🔄reset permainan</button>
+    </p>
+  </div>
+  
+  <!--hubungkan ke file javascript terpisah-->
+  <script src="minigame.js"></script>
+</body>
+
+</html>
